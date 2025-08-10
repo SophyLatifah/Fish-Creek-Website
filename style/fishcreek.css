@@ -1,0 +1,57 @@
+body {
+    background-color: #6699ff;
+    color: #d5e3ff;
+    font-family: Verdana, Arial, sans-serif;
+
+}
+
+header {
+    background-color: #6699ff;
+    color: #003366;
+    font-family: sans-serif;
+}
+
+header h1 {
+    line-height: 200%;
+}
+
+nav{
+    font-weight: bold;
+}
+
+.list dt{
+    background-color: #6699ff;
+    font-weight: bold;
+    color: #003366;
+    font-size: 1.1em;
+}
+
+.list dd{
+    background-color: #6699ff;
+    color: #d5e3ff;
+}
+
+ul {
+    background-color: #6699ff;
+    color: #d5e3ff;
+}
+
+.category {
+    font-width: bold;
+    background-color: #6699ff;
+    color: #003366;
+    font-size: 1.1em;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+#wrapped {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+footer {
+    font-size: 0.70em;
+    font-style: italic;
+}
